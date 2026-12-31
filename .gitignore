@@ -1,0 +1,12 @@
+# Segredos: o .env tem a chave do OpenRouter e NUNCA deve ir para o GitHub.
+.env
+
+# Arquivos gerados pelo Python e pelo pytest
+__pycache__/
+.pytest_cache/
+
+# Ambiente virtual
+.venv/
+
+# Configurações locais do editor (Kiro/VS Code), pessoais de cada máquina
+.vscode/
